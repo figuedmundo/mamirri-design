@@ -216,3 +216,14 @@ The Design OS application itself uses a "Refined Utility" aesthetic:
 - **Layout**: Maximum 800px content width, generous whitespace
 - **Cards**: Minimal borders (1px), subtle shadows, generous padding
 - **Motion**: Subtle fade-ins (200ms), no bouncy animations
+
+
+<skills>
+
+## Skills
+
+You have new skills. If any skill might be relevant then you MUST read it.
+
+- [frontend-design](.opencode/skill/frontend-design/SKILL.md) - Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.
+
+</skills>

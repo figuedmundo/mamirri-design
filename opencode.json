@@ -21,18 +21,14 @@
         "TAVILY_API_KEY": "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"
       }
     },
-    "postman": {
+    "playwright": {
       "type": "local",
       "command": [
-        "docker",
-        "run",
-        "-i",
-        "--rm",
-        "-e",
-        "POSTMAN_API_KEY",
-        "mcp/postman"
+        "npx",
+        "-y",
+        "@playwright/mcp@latest"
       ],
       "enabled": true
-    }
+    },
   }
 }

@@ -1,1 +1,5 @@
 export { PacientesList } from './PacientesList'
+export { PacienteProfile } from './PacienteProfile'
+export { EvaluacionForm } from './EvaluacionForm'
+export { Cronograma } from './Cronograma'
+export { ComparacionBoard } from './ComparacionBoard'

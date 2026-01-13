@@ -1,8 +1,9 @@
 import data from '@/../product/sections/pacientes/data.json'
 import { Cronograma } from './components/Cronograma'
+import type { SesionDeTratamiento } from '@/../product/sections/pacientes/types'
 
 export default function CronogramaPreview() {
-  const sesiones = data.pacientes[0].casosClinicos[0].sesionesTratamiento
+  const sesiones = data.pacientes[0].casosClinicos[0].sesionesTratamiento as unknown as SesionDeTratamiento[]
 
   return (
     <div className="p-8 bg-slate-50 dark:bg-slate-900 min-h-screen">

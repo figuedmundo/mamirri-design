@@ -29,6 +29,6 @@
         "@playwright/mcp@latest"
       ],
       "enabled": true
-    },
+    }
   }
 }

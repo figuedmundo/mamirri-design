@@ -1,0 +1,8 @@
+export { AnalisisDashboard } from './AnalisisDashboard'
+export { HuellaAnalysis } from './HuellaAnalysis'
+export { PosturogramaView } from './PosturogramaView'
+export { VideoAnalysis } from './VideoAnalysis'
+export { EvolucionDashboard } from './EvolucionDashboard'
+export { TestsComparativosChart } from './TestsComparativosChart'
+export { DolorChart } from './DolorChart'
+export { DiagnosticoComparativoCard } from './DiagnosticoComparativoCard'

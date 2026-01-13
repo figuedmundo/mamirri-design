@@ -12,7 +12,7 @@ continue @.claude/commands/design-os/design-screen.md
 Análisis
 The specification suggests a few different views for Análisis:
 [] 1. Dashboard de Análisis - Vista principal con lista de evaluaciones y accesos directos  (missing picture)
-2. Análisis de Huellas - Herramienta de podoscopia digital
+[] 2. Análisis de Huellas - Herramienta de podoscopia digital
 3. Posturograma - Herramienta de marcadores anatómicos
 4. Análisis de Video - Herramienta de biomecánica con slow-motion
 5. Dashboard de Evolución - Comparativa Inicial vs Final

@@ -1,0 +1,5 @@
+export { PlantillasEditor } from './PlantillasEditor'
+export { PropertiesPanel } from './PropertiesPanel'
+export { ClinicalSidePanel } from './ClinicalSidePanel'
+export { Toolbar } from './Toolbar'
+export { InsoleViewer3D } from './InsoleViewer3D'

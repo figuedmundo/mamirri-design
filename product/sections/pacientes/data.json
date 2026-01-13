@@ -10,7 +10,7 @@
       "videoDePostura": "Los videos de postura capturan caminatas o posiciones estáticas para análisis biomecánico y detección de patrones de movimiento."
     },
     "relationships": [
-      "Cada Paciente tiene uno o más Casos Clínicos (episodios de atención para diferentes condiciones)",
+      "Cada Paciente tiene uno o más Casos clínicos (episodios de atención para diferentes condiciones)",
       "Cada Caso Clínico pertenece a un Paciente específico",
       "Cada Caso Clínico tiene una Evaluación inicial",
       "Cada Caso Clínico tiene un Plan de Tratamiento",
@@ -21,856 +21,6 @@
     ]
   },
   "pacientes": [
-    {
-      "id": "pac-001",
-      "nombre": "Juan Pérez",
-      "edad": 45,
-      "ocupacion": "Camarero",
-      "telefono": "+34 612 345 678",
-      "email": "juan.perez@email.com",
-      "fechaNacimiento": "1979-03-15",
-      "activo": true,
-      "fechaCreacion": "2025-01-05",
-      "casosClinicos": [
-        {
-          "id": "caso-001",
-          "pacienteId": "pac-001",
-          "titulo": "Fascitis Plantar - Pie Derecho",
-          "estado": "activo",
-          "fechaInicio": "2025-01-05",
-          "motivoConsulta": "Dolor punzante en el talón derecho al correr. Trabaja 8 horas de pie.",
-          "evaluacion": {
-            "id": "eval-001",
-            "casoClinicoId": "caso-001",
-            "fecha": "2025-01-05",
-            "posturograma": {
-              "cabeza": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "hombros": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "columna": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pelvis": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "rodillas": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "valgo" },
-              "pies": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" }
-            },
-            "testOrtopedicos": {
-              "thomas": { "resultado": 3, "interpretacion": "Acortamiento flexores de cadera" },
-              "ely": { "resultado": 2, "interpretacion": "Retracción TFL" },
-              "ober": { "resultado": 1, "interpretacion": "Normal" },
-              "schober": { "resultado": 12, "interpretacion": "Lumbalgia mecánica" },
-              "ott": { "resultado": 45, "interpretacion": "Disminución flexibilidad" }
-            },
-            "evaluacionAVD": {
-              "barthel": {
-                "comer": 2,
-                "trasladarse": 2,
-                "aseoPersonal": 2,
-                "desplazarse": 2,
-                "escaleras": 1,
-                "vestirse": 2,
-                "total": 11,
-                "interpretacion": "Independiente leve"
-              },
-              "lawton": {
-                "preparacionComida": 2,
-                "cuidadoCasa": 2,
-                "lavadoRopa": 2,
-                "transporte": 1,
-                "medicacion": 1,
-                "total": 8,
-                "interpretacion": "Independiente con dificultad leve"
-              }
-            },
-            "escalaDolor": {
-              "actividad": 7,
-              "reposo": 3,
-              "palpacion": 8,
-              "tipo": "cronico"
-            },
-            "diagnostico": {
-              "indicadorFuncional": "Disminución de la capacidad funcional por dolor en apoyo",
-              "aspectoClinico": "Dolor en zona plantar medial, agravado por bipedestación prolongada",
-              "anatomopatologia": "Inflamación de fascia plantar con alteración de arco longitudinal interno",
-              "consecuenciasAVD": "Dificultad para mantener bipedestación por más de 2 horas"
-            },
-            "huellas": [
-              {
-                "id": "huella-001",
-                "evaluacionId": "eval-001",
-                "tipo": "inicial",
-                "fecha": "2025-01-05",
-                "url": "/images/huellas/juan-perez-001-inicial.jpg",
-                "analisis": {
-                  "arco": "colapsado",
-                  "presionTalón": "alta",
-                  "presionAntepie": "baja",
-                  "desviacion": "valgo"
-                }
-              }
-            ],
-            "videosPostura": [
-              {
-                "id": "video-001",
-                "evaluacionId": "eval-001",
-                "tipo": "caminata",
-                "fecha": "2025-01-05",
-                "url": "/videos/postura/juan-perez-caminata-001.mp4",
-                "duracion": 30,
-                "observaciones": "Hiperpronación derecha con compensación en cadera izquierda"
-              }
-            ]
-          },
-          "planDeTratamiento": {
-            "id": "plan-001",
-            "casoClinicoId": "caso-001",
-            "fechaCreacion": "2025-01-05",
-            "objetivos": {
-              "terapeutico": "Reducir dolor de 7/10 a 3/10 en 4 semanas",
-              "profilactico": "Prevenir progresión de fascitis plantar",
-              "educativo": "Enseñar ejercicios de estiramiento de fascia y gastrocnemio"
-            },
-            "fases": [
-              {
-                "numero": 1,
-                "nombre": "Movilizaciones",
-                "duracionSemanas": 2,
-                "tecnicas": ["Movilizaciones tibio-peroneas", "Masaje profundo fascia plantar"],
-                "objetivos": "Reducir tensión muscular y mejorar movilidad tibial"
-              },
-              {
-                "numero": 2,
-                "nombre": "Stretching",
-                "duracionSemanas": 2,
-                "tecnicas": ["Estiramiento gastrocnemio", "Estiramiento sóleo", "Ejercicios fascia"],
-                "objetivos": "Elongar flexores y mejorar elasticidad de fascia"
-              },
-              {
-                "numero": 3,
-                "nombre": "Ejercicios Funcionales",
-                "duracionSemanas": 4,
-                "tecnicas": ["Propiocepción", "Fortalecimiento intrínseco pie", "Ejercicios de equilibrio"],
-                "objetivos": "Reeducar patrón de marcha y fortalecer soporte del arco"
-              }
-            ],
-            "plantilla": {
-              "id": "plant-001",
-              "casoClinicoId": "caso-001",
-              "tipo": "plantilla-ortopédica",
-              "material": "corcho",
-              "caracteristicas": {
-                "realceInterno": 5,
-                "soporteArco": "completo",
-                "talonera": "blanda",
-                "alturaTotal": 15
-              }
-            }
-          },
-          "sesionesTratamiento": [
-            {
-              "id": "sesion-001",
-              "casoClinicoId": "caso-001",
-              "fecha": "2025-01-08",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Movilización tibio-peronea", "Masaje profundo fascia plantar"],
-              "respuestaPaciente": "Dolor leve durante masaje, mejoría inmediata después",
-              "dolorFinal": 6,
-              "observaciones": "Paciente reporta mejoría al caminar"
-            },
-            {
-              "id": "sesion-002",
-              "casoClinicoId": "caso-001",
-              "fecha": "2025-01-12",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Estiramiento gastrocnemio", "Estiramiento sóleo"],
-              "respuestaPaciente": "Refiere estiramiento intenso pero no doloroso",
-              "dolorFinal": 5,
-              "observaciones": "Reforzar ejercicios en casa"
-            },
-            {
-              "id": "sesion-003",
-              "casoClinicoId": "caso-001",
-              "fecha": "2025-01-26",
-              "faseNumero": 3,
-              "tecnicasAplicadas": ["Propiocepción", "Fortalecimiento intrínseco"],
-              "respuestaPaciente": "Mejora notoria en equilibrio estático",
-              "dolorFinal": 3,
-              "observaciones": "Listo para reevaluación"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pac-002",
-      "nombre": "Ana García",
-      "edad": 62,
-      "ocupacion": "Maestra de primaria jubilada",
-      "telefono": "+34 623 456 789",
-      "email": "ana.garcia@email.com",
-      "fechaNacimiento": "1962-11-20",
-      "activo": true,
-      "fechaCreacion": "2024-12-10",
-      "casosClinicos": [
-        {
-          "id": "caso-002",
-          "pacienteId": "pac-002",
-          "titulo": "Pie Plano Flexible - Bilateral",
-          "estado": "activo",
-          "fechaInicio": "2024-12-10",
-          "motivoConsulta": "Dolor en ambos pies al caminar largas distancias. Fatiga precoz.",
-          "evaluacion": {
-            "id": "eval-002",
-            "casoClinicoId": "caso-002",
-            "fecha": "2024-12-10",
-            "posturograma": {
-              "cabeza": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "hombros": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "columna": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pelvis": { "desviacion": "anteversion", "rotacion": "normal", "lateralizacion": "normal" },
-              "rodillas": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "valgo" },
-              "pies": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "plano" }
-            },
-            "testOrtopedicos": {
-              "thomas": { "resultado": 2, "interpretacion": "Retracción leve flexores" },
-              "ely": { "resultado": 1, "interpretacion": "Normal" },
-              "ober": { "resultado": 1, "interpretacion": "Normal" },
-              "schober": { "resultado": 14, "interpretacion": "Normal" },
-              "ott": { "resultado": 50, "interpretacion": "Normal" }
-            },
-            "evaluacionAVD": {
-              "barthel": {
-                "comer": 2,
-                "trasladarse": 2,
-                "aseoPersonal": 1,
-                "desplazarse": 1,
-                "escaleras": 1,
-                "vestirse": 2,
-                "total": 9,
-                "interpretacion": "Independiente con dificultad moderada"
-              },
-              "lawton": {
-                "preparacionComida": 2,
-                "cuidadoCasa": 1,
-                "lavadoRopa": 2,
-                "transporte": 0,
-                "medicacion": 1,
-                "total": 6,
-                "interpretacion": "Necesita asistencia moderada"
-              }
-            },
-            "escalaDolor": {
-              "actividad": 6,
-              "reposo": 2,
-              "palpacion": 5,
-              "tipo": "cronico"
-            },
-            "diagnostico": {
-              "indicadorFuncional": "Limitación funcional por fatiga precoz y alteración biomecánica",
-              "aspectoClinico": "Hiperpronación bilateral con colapso del arco longitudinal",
-              "anatomopatologia": "Pie plano flexible con insuficiencia del soporte longitudinal",
-              "consecuenciasAVD": "Fatiga y dolor al caminar más de 30 minutos, dificultad para actividades recreativas"
-            },
-            "huellas": [
-              {
-                "id": "huella-002",
-                "evaluacionId": "eval-002",
-                "tipo": "inicial",
-                "fecha": "2024-12-10",
-                "url": "/images/huellas/ana-garcia-001-inicial.jpg",
-                "analisis": {
-                  "arco": "colapsado",
-                  "presionTalón": "normal",
-                  "presionAntepie": "alta",
-                  "desviacion": "valgo"
-                }
-              }
-            ],
-            "videosPostura": [
-              {
-                "id": "video-002",
-                "evaluacionId": "eval-002",
-                "tipo": "caminata",
-                "fecha": "2024-12-10",
-                "url": "/videos/postura/ana-garcia-caminata-001.mp4",
-                "duracion": 45,
-                "observaciones": "Hiperpronación bilateral más marcada en lado izquierdo"
-              }
-            ]
-          },
-          "planDeTratamiento": {
-            "id": "plan-002",
-            "casoClinicoId": "caso-002",
-            "fechaCreacion": "2024-12-10",
-            "objetivos": {
-              "terapeutico": "Reducir fatiga al caminar, corregir hiperpronación",
-              "profilactico": "Prevenir deformidad progresiva del arco",
-              "educativo": "Enseñar ejercicios de fortalecimiento intrínseco y propiocepción"
-            },
-            "fases": [
-              {
-                "numero": 1,
-                "nombre": "Fortalecimiento",
-                "duracionSemanas": 3,
-                "tecnicas": ["Ejercicios intrínsecos", "Propiocepción estática", "Fortalecimiento tibial"],
-                "objetivos": "Mejorar soporte muscular del arco plantar"
-              },
-              {
-                "numero": 2,
-                "nombre": "Estabilización",
-                "duracionSemanas": 4,
-                "tecnicas": ["Ejercicios de equilibrio", "Coordinación marcha"],
-                "objetivos": "Reeducar patrón biomecánico de caminata"
-              }
-            ],
-            "plantilla": {
-              "id": "plant-002",
-              "casoClinicoId": "caso-002",
-              "tipo": "plantilla-ortopédica",
-              "material": "corcho",
-              "caracteristicas": {
-                "realceInterno": 6,
-                "soporteArco": "completo",
-                "talonera": "semirigida",
-                "alturaTotal": 18
-              }
-            }
-          },
-          "sesionesTratamiento": [
-            {
-              "id": "sesion-004",
-              "casoClinicoId": "caso-002",
-              "fecha": "2024-12-14",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Ejercicios intrínsecos", "Propiocepción"],
-              "respuestaPaciente": "Refiere fortalecimiento pero dificultad con equilibrio",
-              "dolorFinal": 5,
-              "observaciones": "Continuar fortalecimiento, introducir ejercicios de equilibrio"
-            },
-            {
-              "id": "sesion-005",
-              "casoClinicoId": "caso-002",
-              "fecha": "2025-01-11",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Ejercicios de equilibrio", "Coordinación marcha"],
-              "respuestaPaciente": "Mejora significativa en estabilidad",
-              "dolorFinal": 3,
-              "observaciones": "Reevaluación recomendada para comparativa inicial"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pac-003",
-      "nombre": "Carlos López",
-      "edad": 38,
-      "ocupacion": "Conductor de reparto",
-      "telefono": "+34 634 567 890",
-      "email": "carlos.lopez@email.com",
-      "fechaNacimiento": "1986-07-22",
-      "activo": true,
-      "fechaCreacion": "2025-01-02",
-      "casosClinicos": []
-    },
-    {
-      "id": "pac-004",
-      "nombre": "Elena Martínez",
-      "edad": 55,
-      "ocupacion": "Enfermera",
-      "telefono": "+34 645 678 901",
-      "email": "elena.martinez@email.com",
-      "fechaNacimiento": "1969-09-08",
-      "activo": true,
-      "fechaCreacion": "2024-11-20",
-      "casosClinicos": [
-        {
-          "id": "caso-003",
-          "pacienteId": "pac-004",
-          "titulo": "Esguince de Tobillo Izquierdo",
-          "estado": "completado",
-          "fechaInicio": "2024-11-20",
-          "fechaFin": "2025-01-10",
-          "motivoConsulta": "Torcedura al bajar escaleras. Edema y dolor persistente.",
-          "evaluacion": {
-            "id": "eval-003",
-            "casoClinicoId": "caso-003",
-            "fecha": "2024-11-20",
-            "posturograma": {
-              "cabeza": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "hombros": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "columna": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pelvis": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "rodillas": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pies": { "desviacion": "normal", "rotacion": "rotacion-externa-izq", "lateralizacion": "normal" }
-            },
-            "testOrtopedicos": {
-              "thomas": { "resultado": 1, "interpretacion": "Normal" },
-              "ely": { "resultado": 1, "interpretacion": "Normal" },
-              "ober": { "resultado": 1, "interpretacion": "Normal" },
-              "schober": { "resultado": 15, "interpretacion": "Normal" },
-              "ott": { "resultado": 52, "interpretacion": "Normal" }
-            },
-            "evaluacionAVD": {
-              "barthel": {
-                "comer": 2,
-                "trasladarse": 2,
-                "aseoPersonal": 2,
-                "desplazarse": 2,
-                "escaleras": 1,
-                "vestirse": 2,
-                "total": 11,
-                "interpretacion": "Independiente"
-              },
-              "lawton": {
-                "preparacionComida": 2,
-                "cuidadoCasa": 2,
-                "lavadoRopa": 2,
-                "transporte": 2,
-                "medicacion": 2,
-                "total": 10,
-                "interpretacion": "Independiente"
-              }
-            },
-            "escalaDolor": {
-              "actividad": 8,
-              "reposo": 4,
-              "palpacion": 9,
-              "tipo": "agudo"
-            },
-            "diagnostico": {
-              "indicadorFuncional": "Limitación de rango de movimiento en dorsiflexión",
-              "aspectoClinico": "Edema perimaleolar, dolor en ligamentos laterales",
-              "anatomopatologia": "Esguince de ligamento peroneo-astragalino con compromiso capsular",
-              "consecuenciasAVD": "Dificultad para caminar en terreno irregular, dolor al subir/bajar escaleras"
-            },
-            "huellas": [
-              {
-                "id": "huella-003",
-                "evaluacionId": "eval-003",
-                "tipo": "inicial",
-                "fecha": "2024-11-20",
-                "url": "/images/huellas/elena-martinez-001-inicial.jpg",
-                "analisis": {
-                  "arco": "normal",
-                  "presionTalón": "normal",
-                  "presionAntepie": "baja",
-                  "desviacion": "normal"
-                }
-              },
-              {
-                "id": "huella-004",
-                "evaluacionId": "eval-003",
-                "tipo": "final",
-                "fecha": "2025-01-10",
-                "url": "/images/huellas/elena-martinez-001-final.jpg",
-                "analisis": {
-                  "arco": "normal",
-                  "presionTalón": "normal",
-                  "presionAntepie": "normal",
-                  "desviacion": "normal"
-                },
-                "comparacion": {
-                  "diferenciaArco": 0,
-                  "mejoraDolor": "Se redujo de 8/10 a 1/10",
-                  "recuperacionROM": "Completa"
-                }
-              }
-            ],
-            "videosPostura": [
-              {
-                "id": "video-003",
-                "evaluacionId": "eval-003",
-                "tipo": "caminata",
-                "fecha": "2024-11-20",
-                "url": "/videos/postura/elena-martinez-caminata-001.mp4",
-                "duracion": 25,
-                "observaciones": "Cojera antálgica izquierda, evita apoyo en tobillo lesionado"
-              }
-            ]
-          },
-          "planDeTratamiento": {
-            "id": "plan-003",
-            "casoClinicoId": "caso-003",
-            "fechaCreacion": "2024-11-20",
-            "objetivos": {
-              "terapeutico": "Recuperar ROM completo de tobillo, eliminar edema",
-              "profilactico": "Prevenir inestabilidad crónica",
-              "educativo": "Fortalecimiento de estabilizadores del tobillo"
-            },
-            "fases": [
-              {
-                "numero": 1,
-                "nombre": "Reducción de Edema y Dolor",
-                "duracionSemanas": 2,
-                "tecnicas": ["Crioterapia", "Masaje linfático", "Movilizaciones suaves"],
-                "objetivos": "Controlar inflamación y reducir dolor agudo"
-              },
-              {
-                "numero": 2,
-                "nombre": "Rehabilitación y Fortalecimiento",
-                "duracionSemanas": 4,
-                "tecnicas": ["Propiocepción", "Ejercicios de equilibrio", "Fortalecimiento peroneos"],
-                "objetivos": "Recuperar estabilidad y ROM completo"
-              }
-            ],
-            "plantilla": {
-              "id": "plant-003",
-              "casoClinicoId": "caso-003",
-              "tipo": "tobillera",
-              "material": "neopreno",
-              "caracteristicas": {
-                "tipoFijacion": "velcro",
-                "nivelInmovilizacion": "parcial",
-                 "altura": "12"
-               }
-            }
-          },
-          "sesionesTratamiento": [
-            {
-              "id": "sesion-006",
-              "casoClinicoId": "caso-003",
-              "fecha": "2024-11-22",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Crioterapia", "Masaje linfático"],
-              "respuestaPaciente": "Edema reducido notablemente tras tratamiento",
-              "dolorFinal": 5,
-              "observaciones": "Continuar con movilizaciones suaves"
-            },
-            {
-              "id": "sesion-007",
-              "casoClinicoId": "caso-003",
-              "fecha": "2024-12-05",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Crioterapia", "Movilizaciones"],
-              "respuestaPaciente": "Mejora progresiva en ROM",
-              "dolorFinal": 3,
-              "observaciones": "Listo para iniciar fase 2"
-            },
-            {
-              "id": "sesion-008",
-              "casoClinicoId": "caso-003",
-              "fecha": "2024-12-15",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Propiocepción", "Ejercicios equilibrio"],
-              "respuestaPaciente": "Recupera balance estático, dificultad dinámica",
-              "dolorFinal": 2,
-              "observaciones": "Fortalecer peroneos en próximas sesiones"
-            },
-            {
-              "id": "sesion-009",
-              "casoClinicoId": "caso-003",
-              "fecha": "2025-01-02",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Fortalecimiento peroneos", "Coordinación marcha"],
-              "respuestaPaciente": "Caminata casi normal, sin cojera",
-              "dolorFinal": 1,
-              "observaciones": "Reevaluación planificada"
-            },
-            {
-              "id": "sesion-010",
-              "casoClinicoId": "caso-003",
-              "fecha": "2025-01-10",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Reevaluación ROM"],
-              "respuestaPaciente": "ROM completo, sin edema, asintomática",
-              "dolorFinal": 0,
-              "observaciones": "Caso completado con éxito, alta terapéutica"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pac-005",
-      "nombre": "Roberto Silva",
-      "edad": 67,
-      "ocupacion": "Jubilado",
-      "telefono": "+34 656 789 012",
-      "email": "roberto.silva@email.com",
-      "fechaNacimiento": "1957-05-30",
-      "activo": true,
-      "fechaCreacion": "2024-10-15",
-      "casosClinicos": [
-        {
-          "id": "caso-004",
-          "pacienteId": "pac-005",
-          "titulo": "Dolor Lumbar Crónico",
-          "estado": "activo",
-          "fechaInicio": "2024-10-15",
-          "motivoConsulta": "Dolor lumbar constante, empeora al estar sentado. Rigidez matutina.",
-          "evaluacion": {
-            "id": "eval-004",
-            "casoClinicoId": "caso-004",
-            "fecha": "2024-10-15",
-            "posturograma": {
-              "cabeza": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "hombros": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "columna": { "desviacion": "cifosis", "rotacion": "normal", "lateralizacion": "normal" },
-              "pelvis": { "desviacion": "retroversion", "rotacion": "normal", "lateralizacion": "normal" },
-              "rodillas": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pies": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" }
-            },
-            "testOrtopedicos": {
-              "thomas": { "resultado": 1, "interpretacion": "Normal" },
-              "ely": { "resultado": 2, "interpretacion": "Acortamiento psoas" },
-              "ober": { "resultado": 1, "interpretacion": "Normal" },
-              "schober": { "resultado": 8, "interpretacion": "Lumbalgia mecánica severa" },
-              "ott": { "resultado": 40, "interpretacion": "Disminución marcada flexibilidad" }
-            },
-            "evaluacionAVD": {
-              "barthel": {
-                "comer": 1,
-                "trasladarse": 1,
-                "aseoPersonal": 1,
-                "desplazarse": 1,
-                "escaleras": 1,
-                "vestirse": 1,
-                "total": 6,
-                "interpretacion": "Necesita ayuda considerable"
-              },
-              "lawton": {
-                "preparacionComida": 1,
-                "cuidadoCasa": 1,
-                "lavadoRopa": 1,
-                "transporte": 0,
-                "medicacion": 2,
-                "total": 5,
-                "interpretacion": "Necesita asistencia considerable"
-              }
-            },
-            "escalaDolor": {
-              "actividad": 6,
-              "reposo": 4,
-              "palpacion": 7,
-              "tipo": "cronico"
-            },
-            "diagnostico": {
-              "indicadorFuncional": "Limitación funcional severa por rigidez lumbar",
-              "aspectoClinico": "Cifosis toracolubbar, contractura paravertebral",
-              "anatomopatologia": "Artrosis facetaria lumbar L4-L5 con acortamiento psoas",
-              "consecuenciasAVD": "Dificultad para AVD básicas, rigidez matutina >30 min, imposibilidad de sentado prolongado"
-            },
-            "huellas": [],
-            "videosPostura": [
-              {
-                "id": "video-004",
-                "evaluacionId": "eval-004",
-                "tipo": "postura-estatica",
-                "fecha": "2024-10-15",
-                "url": "/videos/postura/roberto-silva-postura-001.mp4",
-                "duracion": 60,
-                "observaciones": "Aumento de cifosis en sedestación, compensación anterior de tronco"
-              }
-            ]
-          },
-          "planDeTratamiento": {
-            "id": "plan-004",
-            "casoClinicoId": "caso-004",
-            "fechaCreacion": "2024-10-15",
-            "objetivos": {
-              "terapeutico": "Reducir rigidez lumbar y dolor de 6/10 a 3/10",
-              "profilactico": "Prevenir progresión de cifosis",
-              "educativo": "Ejercicios de estiramiento lumbar y corrección postural"
-            },
-            "fases": [
-              {
-                "numero": 1,
-                "nombre": "Movilizaciones y Estiramientos",
-                "duracionSemanas": 3,
-                "tecnicas": ["Movilizaciones lumbares", "Estiramiento psoas", "Posturas de flexión"],
-                "objetivos": "Mejorar flexibilidad y reducir rigidez"
-              },
-              {
-                "numero": 2,
-                "nombre": "Fortalecimiento y Corrección Postural",
-                "duracionSemanas": 6,
-                "tecnicas": ["Fortalecimiento paravertebral", "Core exercises", "Corrección sedestación"],
-                "objetivos": "Estabilizar columna y corregir patrón postural"
-              }
-            ],
-            "plantilla": null
-          },
-          "sesionesTratamiento": [
-            {
-              "id": "sesion-011",
-              "casoClinicoId": "caso-004",
-              "fecha": "2024-10-18",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Movilizaciones lumbares", "Estiramiento psoas"],
-              "respuestaPaciente": "Dolor leve durante técnica, mejora inmediata posterior",
-              "dolorFinal": 5,
-              "observaciones": "Paciente reporta menor rigidez matutina"
-            },
-            {
-              "id": "sesion-012",
-              "casoClinicoId": "caso-004",
-              "fecha": "2024-10-25",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Posturas de flexión", "Movilizaciones"],
-              "respuestaPaciente": "Mejora progresiva en flexibilidad",
-              "dolorFinal": 4,
-              "observaciones": "Iniciar fortalecimiento paravertebral"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pac-006",
-      "nombre": "Laura Fernández",
-      "edad": 29,
-      "ocupacion": "Diseñadora gráfica",
-      "telefono": "+34 667 890 123",
-      "email": "laura.fernandez@email.com",
-      "fechaNacimiento": "1995-02-14",
-      "activo": true,
-      "fechaCreacion": "2024-12-28",
-      "casosClinicos": []
-    },
-    {
-      "id": "pac-007",
-      "nombre": "Miguel Ángel",
-      "edad": 41,
-      "ocupacion": "Programador de software",
-      "telefono": "+34 678 901 234",
-      "email": "miguel.angel@email.com",
-      "fechaNacimiento": "1983-08-03",
-      "activo": false,
-      "fechaCreacion": "2024-09-05",
-      "casosClinicos": [
-        {
-          "id": "caso-005",
-          "pacienteId": "pac-007",
-          "titulo": "Tendinitis de Aquiles - Derecho",
-          "estado": "inactivo",
-          "fechaInicio": "2024-09-05",
-          "fechaFin": "2024-11-20",
-          "motivoConsulta": "Dolor e inflamación en tendón de Aquiles tras correr",
-          "evaluacion": {
-            "id": "eval-005",
-            "casoClinicoId": "caso-005",
-            "fecha": "2024-09-05",
-            "posturograma": {
-              "cabeza": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "hombros": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "columna": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pelvis": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "rodillas": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" },
-              "pies": { "desviacion": "normal", "rotacion": "normal", "lateralizacion": "normal" }
-            },
-            "testOrtopedicos": {
-              "thomas": { "resultado": 1, "interpretacion": "Normal" },
-              "ely": { "resultado": 1, "interpretacion": "Normal" },
-              "ober": { "resultado": 1, "interpretacion": "Normal" },
-              "schober": { "resultado": 16, "interpretacion": "Normal" },
-              "ott": { "resultado": 55, "interpretacion": "Normal" }
-            },
-            "evaluacionAVD": {
-              "barthel": {
-                "comer": 2,
-                "trasladarse": 2,
-                "aseoPersonal": 2,
-                "desplazarse": 2,
-                "escaleras": 2,
-                "vestirse": 2,
-                "total": 12,
-                "interpretacion": "Independiente total"
-              },
-              "lawton": {
-                "preparacionComida": 2,
-                "cuidadoCasa": 2,
-                "lavadoRopa": 2,
-                "transporte": 2,
-                "medicacion": 2,
-                "total": 10,
-                "interpretacion": "Independiente total"
-              }
-            },
-            "escalaDolor": {
-              "actividad": 5,
-              "reposo": 2,
-              "palpacion": 7,
-              "tipo": "cronico"
-            },
-            "diagnostico": {
-              "indicadorFuncional": "Limitación funcional moderada por dolor al caminar",
-              "aspectoClinico": "Tendón engrosado, dolor al estiramiento y palpación",
-              "anatomopatologia": "Tendinopatía por sobrecarga en tendón de Aquiles",
-              "consecuenciasAVD": "Dificultad para correr, subir escaleras rápidamente, dolor al caminar distancias largas"
-            },
-            "huellas": [],
-            "videosPostura": []
-          },
-          "planDeTratamiento": {
-            "id": "plan-005",
-            "casoClinicoId": "caso-005",
-            "fechaCreacion": "2024-09-05",
-            "objetivos": {
-              "terapeutico": "Eliminar inflamación y dolor en tendón de Aquiles",
-              "profilactico": "Prevenir recidiva de tendinitis",
-              "educativo": "Ejercicios de estiramiento excéntrico y fortalecimiento gemelo"
-            },
-            "fases": [
-              {
-                "numero": 1,
-                "nombre": "Descarga e Inflamación",
-                "duracionSemanas": 2,
-                "tecnicas": ["Descarga", "Crioterapia", "Ultrasonido"],
-                "objetivos": "Controlar inflamación aguda"
-              },
-              {
-                "numero": 2,
-                "nombre": "Rehabilitación",
-                "duracionSemanas": 6,
-                "tecnicas": ["Ejercicios excéntricos", "Estiramiento progresivo", "Fortalecimiento gemelo"],
-                "objetivos": "Fortalecer tendón y prevenir recidivas"
-              }
-            ],
-            "plantilla": null
-          },
-          "sesionesTratamiento": [
-            {
-              "id": "sesion-013",
-              "casoClinicoId": "caso-005",
-              "fecha": "2024-09-08",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Descarga", "Crioterapia"],
-              "respuestaPaciente": "Reducción notable de inflamación tras 48h",
-              "dolorFinal": 4,
-              "observaciones": "Continuar crioterapia en casa"
-            },
-            {
-              "id": "sesion-014",
-              "casoClinicoId": "caso-005",
-              "fecha": "2024-09-15",
-              "faseNumero": 1,
-              "tecnicasAplicadas": ["Ultrasonido", "Descarga"],
-              "respuestaPaciente": "Sin dolor al tacto, inicio rehabilitación",
-              "dolorFinal": 3,
-              "observaciones": "Iniciar ejercicios excéntricos suaves"
-            },
-            {
-              "id": "sesion-015",
-              "casoClinicoId": "caso-005",
-              "fecha": "2024-10-05",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Ejercicios excéntricos", "Estiramiento"],
-              "respuestaPaciente": "Mejora progresiva en fuerza",
-              "dolorFinal": 2,
-              "observaciones": "Continuar progresión de ejercicios"
-            },
-            {
-              "id": "sesion-016",
-              "casoClinicoId": "caso-005",
-              "fecha": "2024-11-20",
-              "faseNumero": 2,
-              "tecnicasAplicadas": ["Reevaluación"],
-              "respuestaPaciente": "Sin dolor, fuerza completa, retorno a actividad sin limitaciones",
-              "dolorFinal": 0,
-              "observaciones": "Caso resuelto, dar alta terapéutica"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "pac-008",
       "nombre": "M.H.Z.",
@@ -970,6 +120,16 @@
                 "duracion": 60,
                 "observaciones": "Marcha con bastón, inestabilidad pélvica con descargas eléctricas en cadera izquierda"
               }
+            ],
+            "notasVoz": [
+              {
+                "id": "voz-001",
+                "tipo": "anamnesis",
+                "fecha": "2024-05-15",
+                "urlAudio": "/audio/anamnesis-mhz.mp3",
+                "transcripcion": "Paciente refiere dolor intenso en zona glútea y sensación de descarga eléctrica. Antecedente de fractura reciente en mayo.",
+                "duracionSegundos": 120
+              }
             ]
           },
           "planDeTratamiento": {
@@ -1015,7 +175,17 @@
               "tecnicasAplicadas": ["Movilizaciones suaves columna", "Movilización cadera", "Crioterapia"],
               "respuestaPaciente": "Refiere alivio leve durante movilización, descargas eléctricas disminuyen en frecuencia",
               "dolorFinal": 8,
-              "observaciones": "Continuar con movilización suave, introducir ejercicios de fortalecimiento leve"
+              "observaciones": "Continuar con movilización suave, introducir ejercicios de fortalecimiento leve",
+              "notasVoz": [
+                {
+                  "id": "voz-002",
+                  "tipo": "evolucion",
+                  "fecha": "2024-05-20",
+                  "urlAudio": "/audio/evolucion-017.mp3",
+                  "transcripcion": "Paciente reporta menos calambres hoy. La movilización fue bien tolerada.",
+                  "duracionSegundos": 45
+                }
+              ]
             },
             {
               "id": "sesion-018",
@@ -1068,6 +238,92 @@
               "observaciones": "Caso estable, seguimiento mensual"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "pac-001",
+      "nombre": "Juan Pérez",
+      "edad": 45,
+      "ocupacion": "Camarero",
+      "telefono": "+34 612 345 678",
+      "email": "juan.perez@email.com",
+      "fechaNacimiento": "1979-03-15",
+      "activo": true,
+      "fechaCreacion": "2025-01-05",
+      "casosClinicos": [
+        {
+          "id": "caso-001",
+          "pacienteId": "pac-001",
+          "titulo": "Fascitis Plantar - Pie Derecho",
+          "estado": "activo",
+          "fechaInicio": "2025-01-05",
+          "motivoConsulta": "Dolor punzante en el talón derecho al correr. Trabaja 8 horas de pie.",
+          "evaluacion": {
+            "id": "eval-001",
+            "casoClinicoId": "caso-001",
+            "fecha": "2025-01-05",
+            "posturograma": {
+              "vistaPosterior": {
+                "pies": "Valgo bilateral"
+              }
+            },
+            "testOrtopedicos": {
+              "thomas": { "resultado": 3, "interpretacion": "Acortamiento flexores de cadera" },
+              "ely": { "resultado": 2, "interpretacion": "Retracción TFL" },
+              "ober": { "resultado": 1, "interpretacion": "Normal" },
+              "schober": { "resultado": 12, "interpretacion": "Lumbalgia mecánica" },
+              "ott": { "resultado": 45, "interpretacion": "Disminución flexibilidad" }
+            },
+            "evaluacionAVD": {
+              "barthel": {
+                "comer": 2,
+                "trasladarse": 2,
+                "aseoPersonal": 2,
+                "desplazarse": 2,
+                "escaleras": 1,
+                "vestirse": 2,
+                "total": 11,
+                "interpretacion": "Independiente leve"
+              },
+              "lawton": {
+                "preparacionComida": 2,
+                "cuidadoCasa": 2,
+                "lavadoRopa": 2,
+                "transporte": 1,
+                "medicacion": 1,
+                "total": 8,
+                "interpretacion": "Independiente con dificultad leve"
+              }
+            },
+            "escalaDolor": {
+              "actividad": 7,
+              "reposo": 3,
+              "palpacion": 8,
+              "tipo": "cronico"
+            },
+            "diagnostico": {
+              "indicadorFuncional": "Disminución de la capacidad funcional por dolor en apoyo",
+              "aspectoClinico": "Dolor en zona plantar medial, agravado por bipedestación prolongada",
+              "anatomopatologia": "Inflamación de fascia plantar con alteración de arco longitudinal interno",
+              "consecuenciasAVD": "Dificultad para mantener bipedestación por más de 2 horas"
+            },
+            "huellas": [],
+            "videosPostura": []
+          },
+          "planDeTratamiento": {
+            "id": "plan-001",
+            "casoClinicoId": "caso-001",
+            "fechaCreacion": "2025-01-05",
+            "objetivos": {
+              "terapeutico": "Reducir dolor",
+              "profilactico": "Prevenir progresión",
+              "educativo": "Enseñar ejercicios"
+            },
+            "fases": [],
+            "plantilla": null
+          },
+          "sesionesTratamiento": []
         }
       ]
     }

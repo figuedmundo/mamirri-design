@@ -2,13 +2,39 @@
 // Data Types
 // =============================================================================
 
+export interface VoiceNote {
+  id: string
+  tipo: 'anamnesis' | 'evolucion' | 'nota-rapida'
+  fecha: string
+  urlAudio: string
+  transcripcion: string
+  duracionSegundos: number
+}
+
 export interface Posturograma {
-  cabeza: DesviacionStatus
-  hombros: DesviacionStatus
-  columna: DesviacionStatus
-  pelvis: DesviacionStatus
-  rodillas: DesviacionStatus
-  pies: DesviacionStatus
+  vistaAnterior?: VistaPostural
+  vistaPosterior?: VistaPostural
+  vistaSagitalLateral?: VistaPostural
+  marcha?: string
+  // Legacy fields for backward compatibility if needed, though structure suggests moving to View-based
+  cabeza?: DesviacionStatus | string
+  hombros?: DesviacionStatus | string
+  columna?: DesviacionStatus | string
+  pelvis?: DesviacionStatus | string
+  rodillas?: DesviacionStatus | string
+  pies?: DesviacionStatus | string
+}
+
+export interface VistaPostural {
+  cabeza?: string
+  hombros?: string
+  trianguloDeTales?: string
+  espinaIliaca?: string
+  columnaCervical?: string
+  columnaDorsal?: string
+  columnaLumbar?: string
+  rodillas?: string
+  pies?: string
 }
 
 export interface DesviacionStatus {
@@ -22,11 +48,12 @@ export interface TestOrtopedicos {
   ely: TestResultado
   ober: TestResultado
   schober: TestResultado
-  ott: TestResultado
+  ott?: TestResultado
+  otto?: TestResultado // Alternative spelling from source
 }
 
 export interface TestResultado {
-  resultado: number
+  resultado: number | string
   interpretacion: string
 }
 
@@ -114,6 +141,7 @@ export interface Evaluacion {
   diagnostico: Diagnostico
   huellas: Huella[]
   videosPostura: VideoDePostura[]
+  notasVoz?: VoiceNote[]
 }
 
 export interface FaseTratamiento {
@@ -142,7 +170,7 @@ export interface Plantilla {
     alturaTotal?: number
     tipoFijacion?: string
     nivelInmovilizacion?: string
-    altura?: number
+    altura?: number | string
   }
 }
 
@@ -164,6 +192,7 @@ export interface SesionDeTratamiento {
   respuestaPaciente: string
   dolorFinal: number
   observaciones: string
+  notasVoz?: VoiceNote[]
 }
 
 export interface CasoClinico {
@@ -174,6 +203,9 @@ export interface CasoClinico {
   fechaInicio: string
   fechaFin?: string
   motivoConsulta: string
+  antecedentesPatologicos?: string[]
+  antecedentesFarmacologicos?: string
+  diagnosticoMedicoInicial?: string
   evaluacion: Evaluacion
   planDeTratamiento: PlanDeTratamiento
   sesionesTratamiento: SesionDeTratamiento[]
@@ -184,6 +216,9 @@ export interface Paciente {
   nombre: string
   edad: number
   ocupacion: string
+  ocupacionAnterior?: string
+  direccion?: string
+  genero?: string
   telefono: string
   email?: string
   fechaNacimiento: string

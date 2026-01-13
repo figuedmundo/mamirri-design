@@ -18,3 +18,13 @@ The specification suggests a few different views for Análisis:
 5. Dashboard de Evolución - Comparativa Inicial vs Final
 
 continue @.claude/commands/design-os/screenshot-design.md 
+
+
+
+The specification suggests a main view for the Biblioteca Médica that combines search, category browsing, and protocol display.
+Since the specification describes a comprehensive interface ("Search Header", "Category Filters", "Technique Cards", "Bibliography Panel"), I recommend creating a single Main Dashboard View that integrates these elements seamlessly.
+I'll create BibliotecaDashboard.tsx as the main entry point, breaking it down into sub-components for cleanliness:
+- SearchBar.tsx
+- CategoryNav.tsx
+- ProtocolList.tsx (containing Technique Cards)
+- BibliographyPanel.tsx

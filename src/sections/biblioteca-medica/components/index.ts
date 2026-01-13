@@ -1,0 +1,5 @@
+export { BibliotecaDashboard } from './BibliotecaDashboard'
+export { SearchBar } from './SearchBar'
+export { CategoryNav } from './CategoryNav'
+export { ProtocolList } from './ProtocolList'
+export { BibliographyPanel } from './BibliographyPanel'
